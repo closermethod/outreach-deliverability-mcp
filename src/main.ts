@@ -27,7 +27,7 @@ import { CallToolRequestSchema, ListToolsRequestSchema } from "@modelcontextprot
 // =====================================================
 const MCP_META = {
   server: "outreach-deliverability-mcp",
-  version: "1.0.0",
+  version: "1.0.2",
   last_verified: "2026-Q3",
   author: "Elisabeth Hitz",
   homepage: "https://elisabethhitz.com",
@@ -159,7 +159,7 @@ const BENCHMARKS: Record<string, any> = {
 // =====================================================
 // MCP SERVER
 // =====================================================
-const server = new Server({ name: "outreach-deliverability-mcp", version: "1.0.0" }, { capabilities: { tools: {} } });
+const server = new Server({ name: "outreach-deliverability-mcp", version: "1.0.2" }, { capabilities: { tools: {} } });
 
 server.setRequestHandler(ListToolsRequestSchema, async () => ({
   tools: [
